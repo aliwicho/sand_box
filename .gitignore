@@ -1,0 +1,46 @@
+# Visual Studio / VS Code
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+out/
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.pdb
+*.ilk
+*.pch
+*.idb
+*.ipch
+*.exe
+*.dll
+*.so
+*.dylib
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Temporary and logs
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+
+# Secrets / local machine configuration
+.env
+.env.*
+!.env.example
+*.user
+*.suo
