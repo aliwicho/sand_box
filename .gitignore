@@ -44,3 +44,6 @@ Thumbs.db
 !.env.example
 *.user
 *.suo
+
+# Local downloads, installers, and third-party source archives
+asset/
